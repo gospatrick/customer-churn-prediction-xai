@@ -1,0 +1,29 @@
+{
+    "selected_model": "Standard Logistic Regression",
+    "threshold": 0.14329353178015636,
+    "validation_f2": 0.754665203045354,
+    "test_metrics": {
+        "accuracy": 0.6432125088841507,
+        "precision": 0.4213759213759214,
+        "recall": 0.9171122994652406,
+        "f1": 0.5774410774410774,
+        "f2": 0.7424242424242424,
+        "roc_auc": 0.8359290473207676
+    },
+    "validation_comparison": [
+        {
+            "model": "Standard Logistic Regression",
+            "threshold": 0.14329353178015636,
+            "validation_f2": 0.754665203045354,
+            "validation_precision": 0.43929712460063897,
+            "validation_recall": 0.919732441471572
+        },
+        {
+            "model": "Balanced Logistic Regression",
+            "threshold": 0.31025201175936873,
+            "validation_f2": 0.7528641570911326,
+            "validation_precision": 0.43328100470957615,
+            "validation_recall": 0.9230769230769231
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+Feature,Mean Absolute SHAP
+num__tenure,1.2088370051453985
+num__TotalCharges,0.5316317070585496
+num__MonthlyCharges,0.4667681181098001
+cat__Contract_Month-to-month,0.30876434119833657
+cat__InternetService_Fiber optic,0.2922591338544235
+cat__Contract_Two year,0.28174911144959036
+cat__InternetService_DSL,0.26280092897197627
+cat__MultipleLines_No,0.14587431304258844
+cat__PaperlessBilling_No,0.14568746719717146
+cat__Dependents_Yes,0.11361860951223197
+cat__InternetService_No,0.10690707906609141
+cat__DeviceProtection_No internet service,0.10690707906609141
+cat__OnlineSecurity_No internet service,0.10690707906609141
+cat__StreamingTV_No internet service,0.10690707906609141
+cat__TechSupport_No internet service,0.10690707906609141
+cat__OnlineBackup_No internet service,0.10690707906609141
+cat__StreamingMovies_No internet service,0.10690707906609141
+cat__StreamingTV_No,0.10439199559008226
+cat__StreamingMovies_No,0.09176709818630871
+cat__StreamingTV_Yes,0.08714756285064244
+cat__StreamingMovies_Yes,0.08683825153052974
+cat__gender_Male,0.08342428005350895
+cat__PaymentMethod_Electronic check,0.08308436921617827
+cat__Partner_Yes,0.08252261660700724
+cat__OnlineSecurity_No,0.08144032960628432
+cat__OnlineSecurity_Yes,0.08121521147338133
+cat__PaymentMethod_Bank transfer (automatic),0.07387573968347573
+cat__TechSupport_No,0.07185558533238763
+cat__gender_Female,0.07137035772310339
+cat__Partner_No,0.07026947650911357
+cat__TechSupport_Yes,0.06391061017232756
+cat__Contract_One year,0.054866781598654296
+cat__PaymentMethod_Credit card (automatic),0.05380268708236979
+num__SeniorCitizen,0.047424438125334235
+cat__MultipleLines_Yes,0.041895391357638506
+cat__PaymentMethod_Mailed check,0.039101601486654224
+cat__OnlineBackup_Yes,0.03021012790611897
+cat__PhoneService_Yes,0.027921699812602726
+cat__DeviceProtection_No,0.027526366710033365
+cat__OnlineBackup_No,0.02145294563831964
+cat__Dependents_No,0.016443569467842534
+cat__DeviceProtection_Yes,0.01541167589705753
+cat__PhoneService_No,0.01419367242856356
+cat__MultipleLines_No phone service,0.01419367242856356
+cat__PaperlessBilling_Yes,0.004503382339354496
